@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon/waha_ops_512.png" width="120" alt="Waha Ops"></p>
+
 # Waha Ops
 
 Waha Operations — a Flutter app for the branch employee inventory-visit
@@ -17,18 +19,15 @@ picker; the only branch in play is the one already selected.
 
 ## Screenshots
 
-| | |
-|---|---|
-| **Pick a branch** — manual, every time, never auto-selected | **Branch home** — Transfer/Return, color-coded, Start Visit |
-| ![Branch select](docs/screenshots/branch-select.jpg) | ![Visit home](docs/screenshots/visit-home.jpg) |
-| **Transfer — product list** — search, filter, scan, real images | **Transfer — staged items** — Qty / Final, aligned columns |
-| ![Transfer products](docs/screenshots/transfer-products.jpg) | ![Transfer items](docs/screenshots/transfer-items.jpg) |
-| **Return — product list** | **Return — staged items** |
-| ![Return products](docs/screenshots/return-products.jpg) | ![Return items](docs/screenshots/return-items.jpg) |
-| **Product filter** — name, barcode, category, description, in-stock | **Quantity popup** — real branch stock, live ending inventory |
-| ![Products filter](docs/screenshots/products-filter.jpg) | ![Product quantity sheet](docs/screenshots/product-quantity-sheet.jpg) |
-| **Operation saved** | **Visit saved** |
-| ![Operation saved](docs/screenshots/operation-saved.jpg) | ![Visit saved](docs/screenshots/visit-saved.jpg) |
+Demo video: [Waha Ops on YouTube](https://youtu.be/pXsGHPSRKsU)
+
+| Pick a branch | Return: product list | Return: quantity |
+|---|---|---|
+| <img src="docs/screenshots/branches.jpg" width="220"> | <img src="docs/screenshots/return-list.jpg" width="220"> | <img src="docs/screenshots/return-quantity.jpg" width="220"> |
+
+| Return: staged items | Transfer: staged items | Visit saved |
+|---|---|---|
+| <img src="docs/screenshots/return-items.jpg" width="220"> | <img src="docs/screenshots/transfer-items.jpg" width="220"> | <img src="docs/screenshots/visit-saved.jpg" width="220"> |
 
 ## Running locally
 
