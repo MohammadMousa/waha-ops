@@ -19,7 +19,7 @@ picker; the only branch in play is the one already selected.
 
 ## Screenshots
 
-Demo video: [Waha Ops on YouTube](https://youtu.be/pXsGHPSRKsU)
+<a href="https://youtu.be/pXsGHPSRKsU"><img src="https://img.youtube.com/vi/pXsGHPSRKsU/maxresdefault.jpg" width="480" alt="Waha Ops demo video"></a>
 
 | Pick a branch | Return: product list | Return: quantity |
 |---|---|---|
